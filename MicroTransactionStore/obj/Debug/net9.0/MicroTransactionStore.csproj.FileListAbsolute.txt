@@ -1,0 +1,14 @@
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\bin\Debug\net9.0\MicroTransactionStore.exe
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\bin\Debug\net9.0\MicroTransactionStore.deps.json
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\bin\Debug\net9.0\MicroTransactionStore.runtimeconfig.json
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\bin\Debug\net9.0\MicroTransactionStore.dll
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\bin\Debug\net9.0\MicroTransactionStore.pdb
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.AssemblyInfoInputs.cache
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.AssemblyInfo.cs
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.csproj.CoreCompileInputs.cache
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.dll
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\refint\MicroTransactionStore.dll
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.pdb
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\MicroTransactionStore.genruntimeconfig.cache
+C:\Users\david.bodeang\Documents\Programering 1\MicroTransactionStore\MicroTransactionStore\obj\Debug\net9.0\ref\MicroTransactionStore.dll
